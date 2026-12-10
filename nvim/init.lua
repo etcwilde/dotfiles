@@ -1,6 +1,7 @@
 require("config.lazy")
 require("config.options")
 require("config.autocmds")
+require("config.filetypes")
 require("config.keymaps")
 require("config.statusline")
 require("config.lsp")
