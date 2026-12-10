@@ -58,7 +58,6 @@ syn keyword logNull   NULL Null null
 syn keyword logFatal      fatal
 syn keyword logError      error FAILURE ABORTED
 
-
 " Highlighting links
 
 hi def link logNinjaLogLine  Type

@@ -7,6 +7,9 @@ return {
     '.sourcekit-lsp',
     'Package.swift',
   },
+  get_language_id = function(_, ftype)
+    return ftype
+  end,
   capabilities = {
     workspace = {
       didChangeWatchedFiles = {

@@ -2,6 +2,12 @@ vim.lsp.config('*', {
   root_markers = { '.git', },
 })
 
+vim.diagnostic.config({
+  virtual_text = true,
+  signs = true,
+  underline = true,
+})
+
 vim.lsp.enable('sourcekit')
 vim.lsp.enable('clangd')
 vim.lsp.enable('pyls')
